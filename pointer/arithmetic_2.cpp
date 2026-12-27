@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+//addition and substraction of constant
 void printarr(int arr[],int n){
     for(int i=0;i<=n;i++)
     {

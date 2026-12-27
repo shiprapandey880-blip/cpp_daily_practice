@@ -5,7 +5,7 @@ void printarr(int arr[],int n){
         for(int end=start;end<n;end++){//for end index of subarr
             //cout<<"("<<start<<","<<end<<")";//print pair of possible start and end of subarr
         for(int i=start;i<=end;i++){
-            cout<<arr[i];
+            cout<<arr[i];//print subarrays
         }
         cout<<",";
     }

@@ -16,13 +16,13 @@ using namespace std;
 //     }
 //     cout<<"maximum sumof subarray is "<<maxsum;
 // }
-//another method
+//another method did multiplication
 void sumsubarr2(int *arr,int n){
     int maxsum=INT16_MIN;//-infinity
     for(int start=0;start<n;start++){
-        int cursum=0;
+        int cursum=1;
         for(int end=start;end<n;end++){
-           cursum+=arr[end];
+           cursum*=arr[end];
            cout<<cursum<<",";
            maxsum=max(maxsum,cursum);
         }
